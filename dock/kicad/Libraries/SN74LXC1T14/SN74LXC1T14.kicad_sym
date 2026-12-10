@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75,10 +75,10 @@
 			)
 		)
 		(symbol "SN74LXC1T14DCK_1_1"
-			(pin input line
-				(at -10.16 -5.08 0)
+			(pin power_in line
+				(at -2.54 2.54 270)
 				(length 2.54)
-				(name "A"
+				(name "VCCI"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -93,17 +93,17 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -2.54 2.54 270)
+			(pin input line
+				(at -10.16 -5.08 0)
 				(length 2.54)
-				(name "VCCI"
+				(name "A"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
