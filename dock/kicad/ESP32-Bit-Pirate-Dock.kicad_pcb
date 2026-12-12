@@ -151,7 +151,7 @@
 			(outputdirectory "/home/admin-andrei/Downloads/esp32_bus_pirate_dock_outputs/")
 		)
 	)
-	(property "BOARD_VER" "3")
+	(property "BOARD_VER" "4")
 	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "F.Cu")
 		(uuid "03b30a95-9244-4dc9-849e-bce740ac1709")
@@ -17907,7 +17907,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "V3-YYWW-XXXXX"
+	(gr_text "V${BOARD_VER}-YYWW-XXXXX"
 		(at 73.475 90.175 0)
 		(layer "F.SilkS")
 		(uuid "b2bef89d-e3ad-4a65-883b-7130a7104fa7")
